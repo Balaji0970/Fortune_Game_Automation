@@ -7,7 +7,7 @@
 [![Tests](https://img.shields.io/badge/Tests-100-brightgreen.svg)](#test-suite)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)
 
-## ✨ Features
+## ✨ Features:
 
 🎯 **Visual Browser Testing** - Watch every test execute in real-time  
 🎰 **Game-Specific Tests** - Fortune Snake features, bonuses, wilds  
